@@ -1,21 +1,68 @@
-### Install ROS Melodic (ros-desktop-full)
+## Install ROS Melodic (ros-desktop-full)
 Follow the installation guide of ROS Melodic from [here](http://wiki.ros.org/melodic/Installation/Ubuntu).
 
-###  Install catkin_tools
+##  Install catkin_tools
 `sudo apt update`  
 `sudo apt install python-catkin-tools`
 
-### Setup ROS workspace
+`mkdir -p catkin_ws/src`  
+`cd catkin_ws/`  
+`wstool init src`
 
-# wstool init src
+## Setup ROS workspace
 
-# Update .rosinstall
+### Update .rosinstall
+`gedit .rosinstall`  
 
-# rosdep install --from-paths src --ignore-src -r -y
+Paste the following:
 
-# sudo apt install ros-melodic-octomap-*
+	- git:
+	    local-name: px4
+	    uri: https://github.com/PX4/Firmware.git
+	    version: 3a910555a190f7aa087c7a3b45f0b44d2c5c04f2
+	
+	- git:
+	    local-name: stl_aep
+	    uri: https://github.com/danielduberg/STL-AEP.git
+	    version: master
+	
+	- git:
+	    local-name: catkin_simple
+	    uri: https://github.com/catkin/catkin_simple.git
+	    version: master
+	
+	- git:
+	    local-name: octomap_mapping
+	    uri: https://github.com/OctoMap/octomap_mapping.git
+	    version: melodic-devel
+	
+	- git:
+	    local-name: rpl_uav
+	    uri: https://github.com/danielduberg/rpl_uav.git
+	    version: master
+	
+	- git:
+	    local-name: dd_gazebo_plugins
+	    uri: https://github.com/danielduberg/dd_gazebo_plugins.git
+	    version: master
+	
+	- git:
+	    local-name: dd_control
+	    uri: https://github.com/danielduberg/dd_control.git
+	    version: master
+	
+	- git:
+	    local-name: dd_nav_goal
+	    uri: https://github.com/danielduberg/dd_nav_goal.git
+	    version: master
+	
+Then continue the installation:
 
-// # sudo apt install python-pip
+`wstool update`  
+`cd ..`  
+`rosdep install --from-paths src --ignore-src -r -y`  
+`sudo apt install ros-melodic-octomap-*`  
+`sudo apt install python-pip`  
 
 // # pip install rtree
 
