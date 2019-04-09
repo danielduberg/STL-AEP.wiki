@@ -1,5 +1,6 @@
 ## Install ROS Melodic (ros-desktop-full)
-Follow the installation guide of ROS Melodic from [here](http://wiki.ros.org/melodic/Installation/Ubuntu).
+Follow the installation guide of ROS Melodic from [here](http://wiki.ros.org/melodic/Installation/Ubuntu).  
+Make sure to follow all the steps described there.
 
 ##  Install catkin_tools
 `sudo apt update`  
@@ -62,22 +63,10 @@ Then continue the installation:
 `cd ..`  
 `rosdep install --from-paths src --ignore-src -r -y`  
 `sudo apt install ros-melodic-octomap-*`  
-`sudo apt install python-pip`  
-
-// # pip install rtree
-
-// # sudo apt install libspatialindex-dev
-
-# Install Mavros and Mavlink
-
-### Install dependencies
-`sudo apt-get update`  
 `sudo apt-get install cmake python-pip python-rosinstall python-rosinstall-generator python-wstool`  
 `sudo apt-get install build-essential python-catkin-tools libprotobuf-dev libprotoc-dev protobuf-compiler`  
-`sudo apt-get install libeigen3-dev libgstreamer1.0-* libimage-exiftool-perl python-jinja2 libgeographic-dev geographiclib-tools ros-melodic-mav*`
-
-`pip install numpy toml future`
-
+`sudo apt-get install libeigen3-dev libgstreamer1.0-* libimage-exiftool-perl python-jinja2 libgeographic-dev geographiclib-tools ros-melodic-mav*`  
+`pip install numpy toml future`  
 `cd ~/catkin_ws`  
 `wget https://raw.githubusercontent.com/mavlink/mavros/master/mavros/scripts/install_geographiclib_datasets.sh`  
 `chmod +x install_geographiclib_datasets.sh`  
