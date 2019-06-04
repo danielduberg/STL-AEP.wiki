@@ -13,7 +13,7 @@ Make sure to follow all the steps described there.
 ## Setup ROS workspace
 
 ### Update .rosinstall
-`cd ~/catkin_ws/src`
+`cd ~/catkin_ws/src`  
 `gedit .rosinstall`  
 
 Paste the following:
