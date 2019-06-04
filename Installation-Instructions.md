@@ -13,14 +13,15 @@ Make sure to follow all the steps described there.
 ## Setup ROS workspace
 
 ### Update .rosinstall
+`cd ~/catkin_ws/src`
 `gedit .rosinstall`  
 
 Paste the following:
 
 	- git:
 	    local-name: px4
-	    uri: https://github.com/PX4/Firmware.git
-	    version: 3a910555a190f7aa087c7a3b45f0b44d2c5c04f2
+	    uri: https://github.com/danielduberg/Firmware.git
+	    version: v1.8.2.1
 	
 	- git:
 	    local-name: stl_aep
